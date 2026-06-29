@@ -335,29 +335,6 @@ footer {
     font-size: 0.95rem;
 }
 
-.hero-visual {
-    margin-top: 64px;
-    width: 100%;
-    max-width: 900px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.hero-visual img, .visual-break img {
-    width: 100%;
-    height: auto;
-    border-radius: 20px;
-    box-shadow: 0 12px 40px rgba(0,0,0,0.06);
-    border: 1px solid var(--card-border);
-    display: block;
-}
-
-.visual-break {
-    max-width: 1000px;
-    margin: 0 auto 120px;
-    padding: 0 24px;
-}
-
 /* Animations */
 .fade-in {
     opacity: 0;
