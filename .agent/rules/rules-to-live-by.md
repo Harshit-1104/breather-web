@@ -16,3 +16,4 @@ trigger: always_on
 - DO NOT run the scripts and code you write yourself unless specifically asked to do so. Instruct the human to run it always even when it's not clear whether you should run it or not.
 - Whenever creating pipelines, if possible, always try to add checkpointing so rerunning the pipeline is not redundant.
 - If you want to debug or run some code or a section of code, create a test file, run that, and then delete the test file after you've done your work.
+- Never commit changes yourself.
