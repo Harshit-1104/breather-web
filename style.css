@@ -217,6 +217,20 @@ h2 {
     font-size: 0.95rem;
 }
 
+.badge-soon {
+    display: inline-block;
+    vertical-align: 3px;
+    margin-left: 8px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: var(--icon-bg);
+    color: var(--accent);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}
+
 .download {
     text-align: center;
     padding: 80px 24px;
